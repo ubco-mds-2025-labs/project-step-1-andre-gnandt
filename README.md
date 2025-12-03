@@ -1,3 +1,7 @@
+# GROUP 15 - members:  
+# Name: Andre Gnandt, ID: 59616136  
+# Name: Jamie Breault, ID: 26478172
+  
 # tourny - Tournament Simulator
 
 A Python package to simulate single-elimination tournaments.
